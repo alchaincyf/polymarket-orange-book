@@ -17,7 +17,9 @@ This book covers everything you need to know about prediction markets and Polyma
 | Edition | PDF |
 |---------|-----|
 | English | [Polymarket-The-Complete-Guide-v260411.pdf](Polymarket-The-Complete-Guide-v260411.pdf) |
-| Chinese | [Polymarket完全指南-v2.0.0.pdf](Polymarket完全指南-v2.0.0.pdf) |
+| Chinese | [Polymarket-Complete-Guide-zh-v2.0.0.pdf](Polymarket-Complete-Guide-zh-v2.0.0.pdf) |
+
+> 💡 Download the PDF for the best reading experience. GitHub's online preview may not render properly.
 
 ## Key Topics
 

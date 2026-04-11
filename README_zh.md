@@ -16,8 +16,10 @@
 
 | 版本 | PDF |
 |------|-----|
-| 中文版 | [Polymarket完全指南-v2.0.0.pdf](Polymarket完全指南-v2.0.0.pdf) |
+| 中文版 | [Polymarket-Complete-Guide-zh-v2.0.0.pdf](Polymarket-Complete-Guide-zh-v2.0.0.pdf) |
 | English | [Polymarket-The-Complete-Guide-v260411.pdf](Polymarket-The-Complete-Guide-v260411.pdf) |
+
+> 💡 PDF 文件建议下载后阅读，体验更佳。GitHub 在线预览可能无法完整渲染。
 
 ## 核心话题
 
