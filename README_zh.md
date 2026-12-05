@@ -2,6 +2,8 @@
 
 > 关于预测市场与 Polymarket 的最全面指南。免费、开源、持续更新。
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/polymarket/?utm_source=github&utm_medium=readme&utm_campaign=polymarket-orange-book)
+
 ![中文封面](screenshots/cover-zh.png)
 
 ## 内容概览

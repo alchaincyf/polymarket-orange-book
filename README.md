@@ -2,6 +2,8 @@
 
 > The most comprehensive guide to prediction markets and Polymarket. Free, open-source, continuously updated.
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/polymarket/?utm_source=github&utm_medium=readme&utm_campaign=polymarket-orange-book)
+
 ![English Cover](screenshots/cover-en.png)
 
 ## What's Inside
