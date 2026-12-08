@@ -57,3 +57,5 @@ This document is for educational purposes only and does not constitute investmen
 ## License
 
 This work is shared freely for educational purposes. Feel free to share and reference with attribution.
+
+**More from Huashu:** [Bird Album](https://birdalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=footer-polymarket-orange-book), an illustration of every bird species · [Sea Album](https://seaalbum.com/en/?utm_source=github&utm_medium=readme&utm_campaign=footer-polymarket-orange-book), sea creatures by color and type · [All projects](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-polymarket-orange-book)
